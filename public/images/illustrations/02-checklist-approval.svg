@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-label="Ilustrasi persetujuan: papan daftar periksa dengan tanda centang dan staf memegang pena">
+<path d="M52 196C36 118 120 48 236 46C348 44 446 98 440 192C434 286 340 334 228 330C126 326 68 280 52 196Z" fill="#FFE6C8"/>
+<g stroke="#17130F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M40 316C160 311 330 320 454 313"/>
+<path d="M150 66L330 64L332 304L148 306Z" fill="#fff"/>
+<path d="M214 50L266 50L266 78L214 78Z" fill="#17130F"/>
+<path d="M178 112L204 112L204 138L178 138Z"/><path d="M182 126L190 134L202 116" stroke="#C87955" stroke-width="5"/>
+<path d="M222 120L306 120M222 134L280 134"/>
+<path d="M178 170L204 170L204 196L178 196Z"/><path d="M182 184L190 192L202 174" stroke="#C87955" stroke-width="5"/>
+<path d="M222 178L300 178M222 192L270 192"/>
+<path d="M178 228L204 228L204 254L178 254Z"/>
+<path d="M222 236L304 236M222 250L286 250"/>
+<path d="M376 170C370 222 372 264 376 298L424 298C428 264 428 222 420 172C406 164 388 164 376 170Z" fill="#C87955"/>
+<circle cx="400" cy="140" r="18" fill="#fff"/>
+<path d="M381 138C382 118 420 116 420 136C410 131 396 131 381 138Z" fill="#17130F"/>
+<path d="M378 194C360 202 346 212 336 224"/>
+<path d="M336 224L318 248" stroke-width="5"/>
+<path d="M390 298L388 316M412 298L414 316"/>
+<path d="M396 148Q401 152 406 148"/>
+<path d="M70 272L106 272L102 306L74 306Z" fill="#fff"/>
+<path d="M88 272C76 252 74 238 78 228C90 240 92 258 88 272Z" fill="#17130F"/>
+<path d="M88 272C102 254 108 240 106 228C94 240 90 258 88 272Z"/>
+<path d="M96 100L96 116M88 108L104 108M366 86L366 98M360 92L372 92"/>
+</g>
+<circle cx="394" cy="140" r="2" fill="#17130F"/><circle cx="408" cy="140" r="2" fill="#17130F"/>
+</svg>

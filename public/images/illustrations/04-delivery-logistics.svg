@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-label="Ilustrasi pengiriman: truk pengantar barang dengan kardus dan pengirim yang melambai">
+<path d="M50 206C34 126 118 58 234 54C346 50 448 100 442 194C436 286 344 334 230 330C126 326 66 288 50 206Z" fill="#FFE6C8"/>
+<g stroke="#17130F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M30 296C150 291 330 300 456 294"/>
+<path d="M84 122L292 120L294 252L86 254Z" fill="#fff"/>
+<path d="M292 158L352 158L392 202L394 252L294 252Z" fill="#fff"/>
+<path d="M306 170L344 170L372 202L306 202Z" fill="#FFE6C8"/>
+<path d="M150 150L206 149L205 196L151 197Z" fill="#fff"/><path d="M178 149L179 166L196 166"/>
+<path d="M214 170L246 169L246 196L215 197Z" fill="#C87955"/>
+<path d="M100 214L276 213"/>
+<circle cx="140" cy="256" r="22" fill="#17130F"/><circle cx="140" cy="256" r="8" fill="#fff"/>
+<circle cx="332" cy="256" r="22" fill="#17130F"/><circle cx="332" cy="256" r="8" fill="#fff"/>
+<path d="M30 160L62 160M20 182L58 182M36 204L66 204"/>
+<path d="M404 252C400 206 402 176 410 156" opacity="0"/>
+<path d="M418 190C412 232 414 268 418 296L452 296C456 266 456 228 450 192C440 186 428 186 418 190Z" fill="#C87955"/>
+<circle cx="434" cy="166" r="16" fill="#fff"/>
+<path d="M418 164C419 146 450 145 451 162C442 158 430 158 418 164Z" fill="#17130F"/>
+<path d="M452 198C464 190 468 180 466 170"/>
+<path d="M428 296L426 316M446 296L450 316"/>
+<path d="M300 86L300 100M293 93L307 93M120 86L120 96M115 91L125 91"/>
+</g>
+<circle cx="428" cy="166" r="2" fill="#17130F"/><circle cx="440" cy="166" r="2" fill="#17130F"/>
+</svg>

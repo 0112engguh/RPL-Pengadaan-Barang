@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-label="Ilustrasi kontrak vendor: dua orang berjabat tangan dengan dokumen kontrak di atasnya">
+<path d="M54 202C36 124 120 54 236 50C348 46 446 98 440 192C434 284 342 332 230 328C128 324 70 284 54 202Z" fill="#FFE6C8"/>
+<g stroke="#17130F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M40 316C160 311 330 320 454 313"/>
+<path d="M190 52L290 50L292 128L192 130Z" fill="#fff"/>
+<path d="M206 70L274 69M206 84L262 84M206 98L250 98"/>
+<circle cx="266" cy="112" r="10" fill="#C87955"/>
+<path d="M92 192C86 240 88 280 94 316L168 316C174 276 174 236 166 194C148 184 110 184 92 192Z" fill="#C87955"/>
+<circle cx="130" cy="150" r="22" fill="#fff"/>
+<path d="M107 148C108 122 154 120 153 146C140 140 124 141 107 148Z" fill="#17130F"/>
+<path d="M312 194C306 242 308 282 314 316L388 316C394 278 394 238 386 196C368 186 330 186 312 194Z" fill="#fff"/>
+<circle cx="350" cy="150" r="22" fill="#fff"/>
+<path d="M328 154C326 124 376 120 374 152C366 142 346 140 328 154Z" fill="#17130F"/>
+<path d="M164 220C190 232 208 244 224 250"/>
+<path d="M314 220C290 232 276 244 258 250"/>
+<path d="M214 244C226 234 252 234 264 244C270 254 262 266 250 268C238 272 224 270 216 262C210 256 210 250 214 244Z" fill="#fff"/>
+<path d="M226 250L246 258M222 258L240 264"/>
+<path d="M124 160Q130 165 136 160M344 160Q350 165 356 160"/>
+<path d="M150 90L150 104M143 97L157 97M340 84L340 96M334 90L346 90"/>
+</g>
+<circle cx="123" cy="150" r="2" fill="#17130F"/><circle cx="137" cy="150" r="2" fill="#17130F"/>
+<circle cx="343" cy="150" r="2" fill="#17130F"/><circle cx="357" cy="150" r="2" fill="#17130F"/>
+</svg>

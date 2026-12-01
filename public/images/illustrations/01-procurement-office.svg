@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-label="Ilustrasi kantor pengadaan: staf bekerja di laptop dengan rak barang dan papan catatan">
+<path d="M58 204C38 122 118 52 232 48C342 44 444 92 438 192C432 284 342 332 230 328C128 324 74 284 58 204Z" fill="#FFE6C8"/>
+<g stroke="#17130F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M44 314C160 309 320 318 452 311"/>
+<path d="M300 72L302 186M430 70L428 188M300 124L430 122M300 184L430 186"/>
+<path d="M312 94L350 96L348 120L311 119Z" fill="#fff"/><path d="M330 95L331 108"/>
+<path d="M360 100L398 99L400 122L361 123Z" fill="#fff"/>
+<path d="M318 144L372 145L371 184L317 183Z" fill="#fff"/><path d="M332 145L333 158L348 158"/>
+<path d="M384 154L418 155L417 184L385 183Z" fill="#17130F"/>
+<path d="M64 70L122 68L124 136L66 138Z" fill="#fff"/>
+<path d="M82 60L104 59L104 72L82 73Z" fill="#17130F"/>
+<path d="M74 88L112 87M74 100L106 100M74 112L110 112"/>
+<path d="M76 124L81 129L90 119" stroke="#C87955" stroke-width="4"/>
+<path d="M88 238L362 240"/>
+<path d="M90 238L90 250L360 252L362 240"/>
+<path d="M104 252L101 314M348 252L350 314"/>
+<path d="M284 254L344 254L343 292L285 291Z"/><path d="M306 272L322 272"/>
+<path d="M212 170L288 172L286 232L210 230Z" fill="#fff"/>
+<path d="M200 232L298 234" stroke-width="4"/>
+<path d="M224 188L270 189M224 202L258 203"/>
+<path d="M226 218L233 225L246 211" stroke="#C87955" stroke-width="4"/>
+<path d="M118 196C110 222 112 246 120 264"/>
+<path d="M108 266L192 266"/><path d="M150 266L150 314M130 314L172 314"/>
+<path d="M126 180C122 208 124 232 130 244L186 240C192 216 190 192 172 180C158 174 140 174 126 180Z" fill="#C87955"/>
+<circle cx="150" cy="152" r="20" fill="#fff"/>
+<path d="M129 150C130 126 170 124 172 148C160 142 146 143 129 150Z" fill="#17130F"/>
+<path d="M178 194C198 206 206 216 214 224"/>
+<path d="M146 160Q152 165 158 160"/>
+<path d="M318 218L346 218L342 240L322 240Z" fill="#fff"/>
+<path d="M332 218C320 196 318 180 322 170C334 182 336 202 332 218Z" fill="#17130F"/>
+<path d="M332 218C346 200 352 186 350 172C338 184 334 204 332 218Z"/>
+<path d="M200 92L200 108M192 100L208 100M250 70L250 80M245 75L255 75"/>
+</g>
+<circle cx="143" cy="152" r="2" fill="#17130F"/><circle cx="160" cy="152" r="2" fill="#17130F"/>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-label="Ilustrasi gudang: pekerja membawa kardus di depan rak penyimpanan">
+<path d="M56 200C38 120 122 52 238 48C346 44 442 96 438 190C434 284 344 332 232 328C130 324 72 282 56 200Z" fill="#FFE6C8"/>
+<g stroke="#17130F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M40 316C160 311 330 320 454 313"/>
+<path d="M60 76L62 312M232 74L230 312"/>
+<path d="M60 150L232 148M60 232L232 234M60 78L232 76"/>
+<path d="M72 110L118 111L117 148L71 147Z" fill="#fff"/><path d="M94 110L95 124"/>
+<path d="M128 122L172 121L171 148L129 149Z" fill="#fff"/>
+<path d="M182 100L224 101L223 148L181 147Z" fill="#17130F"/>
+<path d="M72 188L122 187L121 232L73 231Z" fill="#fff"/><path d="M96 187L97 202L112 202"/>
+<path d="M134 202L176 203L175 232L135 231Z" fill="#fff"/>
+<path d="M186 196L224 195L225 232L187 233Z" fill="#fff"/><path d="M205 195L206 210"/>
+<path d="M76 272L124 273L123 312L77 311Z" fill="#fff"/><path d="M100 272L101 286"/>
+<path d="M138 284L180 283L181 312L137 313Z" fill="#fff"/>
+<path d="M296 170C290 220 292 262 296 288L346 290C352 256 350 214 342 172C328 164 310 164 296 170Z" fill="#C87955"/>
+<circle cx="322" cy="140" r="19" fill="#fff"/>
+<path d="M302 138C303 116 342 114 343 136C332 131 318 131 302 138Z" fill="#17130F"/>
+<path d="M348 190L366 200M300 194L282 206"/>
+<path d="M350 184L424 186L422 246L348 244Z" fill="#fff"/>
+<path d="M386 185L385 245"/><path d="M366 206L404 207"/>
+<path d="M312 290L306 316M334 290L346 316"/>
+<path d="M298 316L314 316M340 318L358 318"/>
+<path d="M318 148Q323 152 328 148"/>
+<path d="M262 90L262 104M255 97L269 97M440 118L440 130M434 124L446 124"/>
+</g>
+<circle cx="316" cy="140" r="2" fill="#17130F"/><circle cx="329" cy="140" r="2" fill="#17130F"/>
+</svg>

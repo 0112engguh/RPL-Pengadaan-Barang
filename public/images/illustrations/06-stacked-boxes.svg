@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-label="Ilustrasi kardus bertumpuk dan satu kardus kosong terbuka untuk tampilan data kosong">
+<path d="M62 206C44 128 124 60 238 56C346 52 442 102 436 196C430 286 340 332 230 328C130 324 78 286 62 206Z" fill="#FFE6C8"/>
+<g stroke="#17130F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M44 314C160 309 330 318 452 311"/>
+<path d="M100 250L184 249L183 312L101 313Z" fill="#fff"/><path d="M142 249L141 268L164 268"/>
+<path d="M190 252L274 251L273 312L191 313Z" fill="#fff"/><path d="M232 251L231 270L254 270"/>
+<path d="M280 258L350 257L349 312L281 313Z" fill="#17130F"/>
+<path d="M126 186L212 185L211 249L127 250Z" fill="#fff"/><path d="M168 185L167 204L190 204"/>
+<path d="M218 196L292 195L291 251L219 252Z" fill="#fff"/><path d="M250 195L249 212"/>
+<path d="M160 124L246 123L245 185L161 186Z" fill="#C87955"/><path d="M202 123L201 142L224 142"/>
+<path d="M350 290L414 289L416 312L352 313Z" fill="#fff"/>
+<path d="M350 290L338 266L398 262L414 289M398 262L412 244" fill="none"/>
+<path d="M360 300L396 300" stroke-width="2"/>
+<path d="M120 96L120 112M112 104L128 104M300 120L300 132M294 126L306 126M372 200L372 212M366 206L378 206"/>
+</g>
+</svg>
