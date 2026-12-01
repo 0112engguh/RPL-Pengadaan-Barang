@@ -10,12 +10,16 @@ return new class extends Migration
     {
         Schema::create('items', function (Blueprint $table) {
             $table->id();
-            $table->string('code')->unique(); // kode barang
+            $table->string('code')->unique();
             $table->string('name');
-            $table->string('unit')->nullable(); // satuan: pcs, box, unit, dll
+            $table->foreignId('category_id')->nullable()->constrained('item_categories')->nullOnDelete();
+            $table->foreignId('unit_of_measure_id')->nullable()->constrained('units_of_measure')->nullOnDelete();
             $table->text('description')->nullable();
             $table->decimal('last_price', 15, 2)->nullable();
+            $table->boolean('is_active')->default(true);
             $table->timestamps();
+
+            $table->index(['name', 'is_active']);
         });
     }
 

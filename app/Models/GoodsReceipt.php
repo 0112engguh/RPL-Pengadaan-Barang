@@ -14,14 +14,14 @@ class GoodsReceipt extends Model
         'purchase_order_id',
         'received_by',
         'received_date',
+        'status',
         'note',
+        'inspection_note',
     ];
 
     protected function casts(): array
     {
-        return [
-            'received_date' => 'date',
-        ];
+        return ['received_date' => 'date'];
     }
 
     public function purchaseOrder()
@@ -37,5 +37,10 @@ class GoodsReceipt extends Model
     public function items()
     {
         return $this->hasMany(GoodsReceiptItem::class);
+    }
+
+    public function returns()
+    {
+        return $this->hasMany(ReturnRecord::class);
     }
 }

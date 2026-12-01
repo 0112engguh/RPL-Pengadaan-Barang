@@ -10,15 +10,19 @@ return new class extends Migration
     {
         Schema::create('vendors', function (Blueprint $table) {
             $table->id();
+            $table->string('code')->unique();
             $table->string('name');
             $table->string('contact_person')->nullable();
             $table->string('phone')->nullable();
             $table->string('email')->nullable();
             $table->text('address')->nullable();
+            $table->text('notes')->nullable();
+            $table->boolean('is_active')->default(true);
             $table->timestamps();
+
+            $table->index(['name', 'is_active']);
         });
 
-        // Sekarang vendors sudah ada, tambahkan FK dari users.vendor_id
         Schema::table('users', function (Blueprint $table) {
             $table->foreign('vendor_id')->references('id')->on('vendors')->nullOnDelete();
         });

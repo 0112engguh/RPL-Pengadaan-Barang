@@ -13,15 +13,15 @@ class GoodsReceiptItem extends Model
         'goods_receipt_id',
         'purchase_order_item_id',
         'quantity_received',
+        'quantity_rejected',
+        'condition',
         'matches_po',
         'note',
     ];
 
     protected function casts(): array
     {
-        return [
-            'matches_po' => 'boolean',
-        ];
+        return ['matches_po' => 'boolean'];
     }
 
     public function goodsReceipt()

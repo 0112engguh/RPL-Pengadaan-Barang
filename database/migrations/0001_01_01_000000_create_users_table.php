@@ -24,11 +24,15 @@ return new class extends Migration
                 'super_admin',
             ])->default('staff');
 
-            $table->string('unit_kerja')->nullable(); // unit kerja / departemen (untuk staff)
-            $table->unsignedBigInteger('vendor_id')->nullable(); // FK ditambahkan di migration vendors
+            $table->unsignedBigInteger('work_unit_id')->nullable();
+            $table->unsignedBigInteger('vendor_id')->nullable();
+            $table->string('phone')->nullable();
+            $table->boolean('is_active')->default(true);
 
             $table->rememberToken();
             $table->timestamps();
+
+            $table->index(['role', 'is_active']);
         });
 
         Schema::create('password_reset_tokens', function (Blueprint $table) {

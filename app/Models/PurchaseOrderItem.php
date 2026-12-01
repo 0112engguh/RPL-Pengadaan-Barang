@@ -39,4 +39,25 @@ class PurchaseOrderItem extends Model
     {
         return $this->hasMany(GoodsReceiptItem::class);
     }
+
+    public function receivedQuantity(): int
+    {
+        return (int) $this->goodsReceiptItems()->sum('quantity_received');
+    }
+
+    public function rejectedQuantity(): int
+    {
+        return (int) $this->goodsReceiptItems()->sum('quantity_rejected');
+    }
+
+    public function acceptedQuantity(): int
+    {
+        return max(0, $this->receivedQuantity() - $this->rejectedQuantity());
+    }
+
+    public function remainingQuantity(): int
+    {
+        // Barang yang ditolak tetap menunggu pengiriman ulang, jadi sisa dihitung dari yang diterima bersih.
+        return max(0, $this->quantity - $this->acceptedQuantity());
+    }
 }

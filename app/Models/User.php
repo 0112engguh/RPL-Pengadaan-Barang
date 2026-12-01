@@ -2,7 +2,7 @@
 
 namespace App\Models;
 
-use Illuminate\Contracts\Auth\MustVerifyEmail;
+use App\Support\Workflow;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Foundation\Auth\User as Authenticatable;
 use Illuminate\Notifications\Notifiable;
@@ -16,8 +16,10 @@ class User extends Authenticatable
         'email',
         'password',
         'role',
-        'unit_kerja',
+        'work_unit_id',
         'vendor_id',
+        'phone',
+        'is_active',
     ];
 
     protected $hidden = [
@@ -30,10 +32,14 @@ class User extends Authenticatable
         return [
             'email_verified_at' => 'datetime',
             'password' => 'hashed',
+            'is_active' => 'boolean',
         ];
     }
 
-    // Relasi
+    public function workUnit()
+    {
+        return $this->belongsTo(WorkUnit::class);
+    }
 
     public function vendor()
     {
@@ -49,8 +55,6 @@ class User extends Authenticatable
     {
         return $this->hasMany(PurchaseRequest::class, 'approved_by');
     }
-
-    // Role helper
 
     public function isSuperAdmin(): bool
     {
@@ -80,5 +84,10 @@ class User extends Authenticatable
     public function hasRole(string $role): bool
     {
         return $this->role === $role;
+    }
+
+    public function roleLabel(): string
+    {
+        return Workflow::roleLabel($this->role);
     }
 }

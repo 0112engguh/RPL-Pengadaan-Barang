@@ -10,30 +10,39 @@ return new class extends Migration
     {
         Schema::create('purchase_orders', function (Blueprint $table) {
             $table->id();
-            $table->string('po_number')->unique(); // no. PO, auto generate
+            $table->string('po_number')->unique();
+            $table->foreignId('purchase_request_id')->unique()->constrained('purchase_requests')->restrictOnDelete();
+            $table->foreignId('vendor_id')->constrained('vendors')->restrictOnDelete();
+            $table->foreignId('created_by')->constrained('users')->restrictOnDelete();
 
-            $table->foreignId('purchase_request_id')->constrained('purchase_requests')->cascadeOnDelete();
-            $table->foreignId('vendor_id')->constrained('vendors')->cascadeOnDelete();
-            $table->foreignId('created_by')->constrained('users')->cascadeOnDelete();
-
+            $table->text('delivery_address')->nullable();
+            $table->text('delivery_note')->nullable();
+            $table->date('expected_date')->nullable();
             $table->decimal('total_amount', 15, 2)->default(0);
 
             $table->enum('status', [
                 'dibuat',
-                'dikirim_ke_vendor',
+                'menunggu_konfirmasi_vendor',
                 'dikonfirmasi_vendor',
-                'barang_diterima',
-            ])->default('dibuat');
+                'dalam_pengiriman',
+                'menunggu_penerimaan',
+                'diterima_sebagian',
+                'perlu_retur',
+                'selesai',
+                'dibatalkan',
+            ])->default('menunggu_konfirmasi_vendor');
 
-            $table->string('pdf_path')->nullable(); // path file PDF PO
-
+            $table->timestamp('confirmed_at')->nullable();
             $table->timestamps();
+
+            $table->index(['status', 'created_at']);
+            $table->index('vendor_id');
         });
 
         Schema::create('purchase_order_items', function (Blueprint $table) {
             $table->id();
             $table->foreignId('purchase_order_id')->constrained('purchase_orders')->cascadeOnDelete();
-            $table->foreignId('item_id')->constrained('items')->cascadeOnDelete();
+            $table->foreignId('item_id')->constrained('items')->restrictOnDelete();
             $table->unsignedInteger('quantity');
             $table->decimal('price', 15, 2);
             $table->decimal('subtotal', 15, 2);
