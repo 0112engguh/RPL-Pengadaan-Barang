@@ -23,13 +23,25 @@ class AuthenticatedSessionController extends Controller
             'password' => ['required'],
         ]);
 
-        if (! Auth::attempt($credentials, $request->boolean('remember'))) {
+        if (! Auth::attempt([...$credentials, 'is_active' => true], $request->boolean('remember'))) {
             throw ValidationException::withMessages([
-                'email' => 'Email atau password salah.',
+                'email' => 'Email atau password salah, atau akun Anda tidak aktif.',
             ]);
         }
 
         $request->session()->regenerate();
+
+        $user = Auth::user();
+        if ($user->isVendor() && $user->vendor_id) {
+            $registration = \App\Models\VendorRegistration::where('approved_vendor_id', $user->vendor_id)->first();
+            if ($registration && $registration->status !== \App\Models\VendorRegistration::STATUS_APPROVED) {
+                Auth::guard('web')->logout();
+                $request->session()->invalidate();
+                throw ValidationException::withMessages([
+                    'email' => 'Pendaftaran vendor Anda saat ini berstatus "' . \App\Models\VendorRegistration::statusLabel($registration->status) . '" dan belum dapat mengakses portal vendor.',
+                ]);
+            }
+        }
 
         return redirect()->intended($this->dashboardRoute());
     }
@@ -44,9 +56,6 @@ class AuthenticatedSessionController extends Controller
         return redirect('/login');
     }
 
-    /**
-     * Arahkan user ke dashboard sesuai role setelah login.
-     */
     protected function dashboardRoute(): string
     {
         return match (Auth::user()->role) {
